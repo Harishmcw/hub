@@ -17,6 +17,7 @@ echo '
   linux    arm64    Linux ARM 64-bit
   windows  386      Windows 32-bit
   windows  amd64    Windows 64-bit
+  windows  arm64    Windows ARM 64-bit
 ' | {
   while read os arch label; do
     [ -n "$os" ] || continue
